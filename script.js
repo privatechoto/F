@@ -1,4 +1,4 @@
-const API_BASE_URL = "https://backend-production-dc20e.up.railway.app";
+const API_BASE_URL = "https://backend-production-cb25335f.up.railway.app";
 
 const btnCode = document.getElementById("btn-code");
 const phoneInput = document.getElementById("phone");
